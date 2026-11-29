@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="career-ops" width="250" height="56"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="Devzard" width="250" height="52"></picture></p>
 
 <p align="center">El agente de IA open source para buscar empleo.</p>
 
@@ -113,7 +113,7 @@ El silencio después de pulsar enviar no va contigo. Bastante gente vio lo mismo
 
 > Aplica mejor a menos. Señal antes que volumen. Evidencia antes que palabras clave. Decide un humano. Local primero. Dignidad a ambos lados de la mesa.
 
-<p align="center"><a href="https://career-ops.org/es/manifesto?utm_source=readme&utm_content=es"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcareer-ops-hq%2Fcareer-ops%2Fmain%2FSIGNATURES.md&search=n%3A(%5Cd%2B)%5Cs*%24&replace=%241%20signatories&label=THE%20CAREEROPS%20MANIFESTO&color=DD7627&style=for-the-badge&labelColor=2b3137" alt="El manifiesto CareerOps: recuento de firmantes en vivo"></a></p>
+<p align="center"><a href="https://career-ops.org/es/manifesto?utm_source=readme&utm_content=es"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcareer-ops-hq%2Fcareer-ops%2Fmain%2FSIGNATURES.md&search=n%3A(%5Cd%2B)%5Cs*%24&replace=%241%20signatories&label=THE%20CAREEROPS%20MANIFESTO&color=26D1EB&style=for-the-badge&labelColor=2b3137" alt="El manifiesto CareerOps: recuento de firmantes en vivo"></a></p>
 
 <p align="center">Algunos de ellos, con sus propias palabras.</p>
 

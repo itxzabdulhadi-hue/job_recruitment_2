@@ -1,5 +1,5 @@
 /**
- * HTTP mapping for a career-ops CLI invoked with --json.
+ * HTTP mapping for a Devzard CLI invoked with --json.
  * Exit 1 with a parsed error is the caller's fault. Exit 2/3/4 match
  * set-status.mjs: not found, ambiguous, lock timeout.
  */

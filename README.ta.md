@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="career-ops" width="250" height="56"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark.svg"><img src="docs/wordmark-light.svg" alt="Devzard" width="250" height="52"></picture></p>
 
 <p align="center">வேலை தேடலுக்கான ஓப்பன் சோர்ஸ் AI ஏஜென்ட்.</p>
 
@@ -111,7 +111,7 @@ npx @santifer/career-ops init
 
 > குறைவானவற்றுக்கு, சிறப்பாக விண்ணப்பியுங்கள். எண்ணிக்கையை விடச் சமிக்ஞை. முக்கிய வார்த்தைகளை விடச் சான்று. முடிவெடுப்பது மனிதர். முதலில் லோக்கல். மேசையின் இரு பக்கங்களிலும் மாண்பு.
 
-<p align="center"><a href="https://career-ops.org/manifesto?utm_source=readme"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcareer-ops-hq%2Fcareer-ops%2Fmain%2FSIGNATURES.md&search=n%3A(%5Cd%2B)%5Cs*%24&replace=%241%20signatories&label=THE%20CAREEROPS%20MANIFESTO&color=DD7627&style=for-the-badge&labelColor=2b3137" alt="CareerOps அறிக்கை: கையொப்பமிட்டவர்களின் நேரடி எண்ணிக்கை"></a></p>
+<p align="center"><a href="https://career-ops.org/manifesto?utm_source=readme"><img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcareer-ops-hq%2Fcareer-ops%2Fmain%2FSIGNATURES.md&search=n%3A(%5Cd%2B)%5Cs*%24&replace=%241%20signatories&label=THE%20CAREEROPS%20MANIFESTO&color=26D1EB&style=for-the-badge&labelColor=2b3137" alt="CareerOps அறிக்கை: கையொப்பமிட்டவர்களின் நேரடி எண்ணிக்கை"></a></p>
 
 <p align="center">அவர்களில் சிலர், அவர்களின் சொந்த வார்த்தைகளில்.</p>
 

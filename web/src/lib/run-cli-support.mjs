@@ -463,7 +463,7 @@ export function noOutputError({ emittedText, sawError, cleanExit, stderrSnippet 
   if (emittedText || sawError) return null;
   const detail = stderrSnippet ? ` (${stderrSnippet})` : "";
   if (!cleanExit) return `The CLI exited with an error — is it installed and authenticated?${detail}`;
-  return `The CLI produced no output — is it installed and authenticated?${detail} (career-ops is best on Claude Code.)`;
+  return `The CLI produced no output — is it installed and authenticated?${detail} (Devzard is best on Claude Code.)`;
 }
 
 // Message for a run the route stopped at its own time limit. It names the limit,

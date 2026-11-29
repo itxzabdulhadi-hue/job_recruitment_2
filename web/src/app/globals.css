@@ -14,18 +14,17 @@
 @custom-variant md-tall (@media (min-width: 48rem) and (min-height: 56rem));
 
 /* ──────────────────────────────────────────────────────────────────────────
-   Design tokens — inherited from career-ops-docs. Brand burnt-orange #dd7627
-   (mode-invariant), zinc neutrals, light + dark (Fumadocs neutral values).
+   Design tokens — Devzard brand. Logo geometry: near-black #0B0B0B mark +
+   electric cyan #26D1EB slash on white. Cool zinc neutrals, light + dark.
    ────────────────────────────────────────────────────────────────────────── */
 @theme {
-  --color-brand: hsl(26 73% 51%);
-  --color-brand-200: hsl(33 100% 60%); /* hover / lighter */
-  /* Near-black on the brand orange: 5.2:1 on brand, 8.3:1 on brand-200 hover
-     (white was 3.14:1, an AA fail in BOTH themes since the button is the same).
-     The brand orange itself is untouched — only what sits on top of it. */
-  --color-brand-foreground: hsl(24 30% 12%);
-  --color-brand-soft: hsl(26 73% 51% / 0.12);
-  --color-brand-secondary: #fc7744;
+  --color-brand: hsl(188 83% 54%); /* #26D1EB — the logo slash */
+  --color-brand-200: hsl(189 86% 65%); /* #57DCF2 — hover / lighter */
+  --color-brand-deep: hsl(193 82% 31%); /* #0E7490 — cyan that passes AA on white */
+  /* Near-black on the brand cyan: 10.7:1 (the logo pairs black on cyan). */
+  --color-brand-foreground: hsl(0 0% 4%);
+  --color-brand-soft: hsl(188 83% 54% / 0.12);
+  --color-brand-secondary: #155E75;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
@@ -42,40 +41,40 @@
   --color-foreground: var(--fg);
   --color-muted: var(--muted);
   --color-faint: var(--faint);
-  --color-landing: var(--landing); /* editorial olive (light) / cream (dark) — docs landing-foreground */
-  /* Brand as SMALL TEXT: the raw orange only passes AA in dark (4.95); in light
-     it's 2.6-3.1 on cream/white. brand-text darkens it for light and keeps the
-     raw brand in dark. Every text color (text-*, CSS color) uses brand-text;
-     brand stays for fills, borders, rings and gradients. */
+  --color-landing: var(--landing); /* logo black (light) / off-white (dark) — editorial headline */
+  /* Brand as SMALL TEXT: the raw cyan reads 10.7 on black but only 1.8 on
+     white, so light mode uses brand-deep (5.4:1 on white) and dark keeps the
+     raw cyan. Every text color (text-*, CSS color) uses brand-text; brand
+     stays for fills, borders, rings and gradients. */
   --color-brand-text: var(--brand-text);
 }
 
 :root {
-  --bg: #f7f6f3; /* warm off-white (docs stone tone) */
+  --bg: #ffffff; /* logo white */
   --surface: #ffffff;
-  --surface-hover: #efeeea;
-  --border: hsl(40 9% 86%);
-  --fg: hsl(30 10% 11%); /* warm near-black, high legibility */
-  --muted: hsl(35 9% 34%); /* darker than before for readable body text */
-  --faint: hsl(35 7% 42%); /* AA: ~4.6:1 on #fff (was 50% ≈ 3.9:1, failed small text) */
-  --landing: #59592a; /* olive editorial headline */
-  --brand-text: hsl(26 80% 36%); /* darkened brand for small text: 5.5 white / 5.1 cream / 4.7 surface-hover */
-  --dot: 40 8% 42% / 0.09;
-  --pre-bg: #f2f1ed;
+  --surface-hover: #f4f4f5; /* zinc-100 */
+  --border: hsl(240 6% 90%); /* zinc-200 */
+  --fg: hsl(0 0% 4%); /* logo black */
+  --muted: hsl(240 4% 36%); /* zinc-600, 7.7:1 */
+  --faint: hsl(240 4% 46%); /* zinc-500, 4.8:1 on #fff */
+  --landing: #0b0b0b; /* logo black editorial headline */
+  --brand-text: hsl(193 82% 31%); /* #0E7490 — 5.4:1 white / 5.0 surface-hover */
+  --dot: 240 4% 46% / 0.10;
+  --pre-bg: #f4f4f5;
   color-scheme: light;
 }
 
 @media screen {
   .dark {
     --bg: #0a0a0a;
-    --surface: #161616;
-    --surface-hover: #232323;
+    --surface: #141414;
+    --surface-hover: #1f1f1f;
     --border: #262626;
     --fg: #fafafa;
     --muted: #a1a1aa;
-    --faint: #8b8b95; /* AA: ~4.6:1 on #161616 (was #71717a ≈ 3.7:1, failed small text) */
-    --landing: #e4e2d0; /* cream editorial headline */
-    --brand-text: hsl(26 73% 51%); /* raw brand already passes in dark (≥4.95 on bg/surface) */
+    --faint: #8b8b95; /* AA: ~4.6:1 on #141414 */
+    --landing: #f4f4f5; /* off-white editorial headline */
+    --brand-text: hsl(188 83% 54%); /* raw cyan — 10.7:1 on bg, ~9.8 on surface */
     --dot: 240 5% 65% / 0.10;
     --pre-bg: #111111;
     color-scheme: dark;
@@ -344,9 +343,9 @@ html {
 .co-cost[data-size="xs"]{font-size:10.5px;padding:.16rem .4rem;letter-spacing:.04em;text-transform:uppercase}
 .co-cost[data-size="sm"]{font-size:11px;padding:.24rem .5rem}
 .co-cost[data-tone="free"]{color:hsl(162 91% 24%);background:hsl(160 64% 46% / .12);border-color:hsl(160 64% 46% / .28)}
-.co-cost[data-tone="spend"]{color:hsl(35 9% 34%);background:hsl(35 8% 46% / .12);border-color:hsl(35 8% 46% / .26)}
+.co-cost[data-tone="spend"]{color:hsl(240 4% 36%);background:hsl(240 4% 46% / .12);border-color:hsl(240 4% 46% / .26)}
 @media screen{
 html.dark .co-cost[data-tone="free"]{color:hsl(158 64% 60%);background:hsl(158 64% 52% / .13);border-color:hsl(158 64% 52% / .26)}
-html.dark .co-cost[data-tone="spend"]{color:hsl(35 8% 70%);background:hsl(35 6% 60% / .12);border-color:hsl(35 6% 60% / .24)}
+html.dark .co-cost[data-tone="spend"]{color:hsl(240 4% 70%);background:hsl(240 5% 60% / .12);border-color:hsl(240 5% 60% / .24)}
 }
 .co-cost svg{width:.85em;height:.85em}

@@ -11,7 +11,7 @@
  */
 
 /**
- * Split a career-ops data file into lines, tolerating CRLF.
+ * Split a Devzard data file into lines, tolerating CRLF.
  *
  * `data/` is gitignored (see .gitignore), so the repo-wide `eol=lf` policy in
  * .gitattributes does NOT reach the user's own pipeline.md / scan-history.tsv:

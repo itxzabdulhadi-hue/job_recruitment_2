@@ -2,7 +2,7 @@
  * upload-name.mjs — the file name an employer sees for the tailored CV the
  * apply flow attaches (#6399).
  *
- * The PDF on disk is named for career-ops, `cv-{candidate}-{report}-{company}-
+ * The PDF on disk is named for Devzard, `cv-{candidate}-{report}-{company}-
  * {date}.pdf`, and the manifest and matchers (cv-match.mjs) depend on that
  * pattern, so it never changes. What changes is the name the upload carries:
  * fillSession hands Playwright a file payload (name + bytes) instead of the

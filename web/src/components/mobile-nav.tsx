@@ -119,9 +119,12 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
       <style>{STYLE}</style>
 
       <header className="co-mnav flex items-center gap-2 border-b border-border px-4 pb-3 md:hidden">
-        <Link href="/" className="flex min-h-[44px] items-center gap-2" aria-label="career-ops home">
+        <Link href="/" className="flex min-h-[44px] items-center gap-2" aria-label="Devzard home">
           <CoMark size={26} />
-          <span className={`${instrumentSerif.className} relative -top-px text-xl text-landing`}>career-ops</span>
+          <span className="relative -top-px flex items-center" role="img" aria-label="Devzard">
+            <img src="/brand/devzard-wordmark-light.svg" alt="" className="h-4 w-auto dark:hidden" />
+            <img src="/brand/devzard-wordmark-dark.svg" alt="" className="hidden h-4 w-auto dark:block" />
+          </span>
         </Link>
         <div className="ml-auto flex items-center gap-0.5">
           <ThemeToggle />

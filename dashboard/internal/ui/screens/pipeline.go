@@ -2552,9 +2552,9 @@ func (m PipelineModel) renderHelp() string {
 	// The manifesto segment is an OSC 8 hyperlink (utm_source=dashboard);
 	// terminals without support show the same text, just not clickable. The
 	// gap math uses the plain text so the escapes never skew the layout.
-	const brandPlain = "built on the CareerOps Manifesto · career-ops by santifer.io"
+	const brandPlain = "built on the CareerOps Manifesto · Devzard by santifer.io"
 	manifestoLink := "\x1b]8;;https://career-ops.org/manifesto?utm_source=dashboard\x1b\\built on the CareerOps Manifesto\x1b]8;;\x1b\\"
-	brand := lipgloss.NewStyle().Foreground(m.theme.Overlay).Render(manifestoLink + " · career-ops by santifer.io")
+	brand := lipgloss.NewStyle().Foreground(m.theme.Overlay).Render(manifestoLink + " · Devzard by santifer.io")
 
 	keys := joinHelp(budget, []helpPiece{
 		piece("↑↓/jk", i18n.Current.HelpNav, false),

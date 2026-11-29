@@ -3,12 +3,12 @@
  * for the web read path.
  *
  * The header-alias table is NOT mirrored here: it is loaded at runtime from
- * `tracker-aliases.json` in the career-ops root — the same single source
+ * `tracker-aliases.json` in the Devzard root — the same single source
  * tracker-parse.mjs exports as HEADER_ALIASES — so the web reader and the Node
  * tracker tooling can never drift (PR #1598 review). A build-time import of the
  * core module is impossible: Turbopack's root is pinned to web/ (see
  * next.config.mjs) and refuses modules outside it, so the shared source is a
- * JSON file read with fs, like every other career-ops file this app consumes.
+ * JSON file read with fs, like every other Devzard file this app consumes.
  *
  * Plain .mjs (same pattern as clean-chips.mjs) so tests/tracker-columns.test.mjs can
  * import it directly under Node and regression-test the REAL alias chain.
@@ -56,7 +56,7 @@ const REQUIRED_FIELDS = ["num", "company", "role", "score", "status"];
  * `fallbackRootDir` then points at the checkout that runs the web app. Cache
  * entries remain keyed by the resolved file's mtime+size, and failures are
  * never cached so a recovered primary file is picked up immediately.
- * @param {string} rootDir - primary career-ops root.
+ * @param {string} rootDir - primary Devzard root.
  * @param {string} [fallbackRootDir] - running system checkout.
  * @returns {Record<string, string>}
  */

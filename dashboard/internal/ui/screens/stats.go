@@ -672,7 +672,7 @@ func (m StatsModel) renderHelp() string {
 
 	keyStyle := lipgloss.NewStyle().Bold(true).Foreground(m.theme.Text)
 	descStyle := lipgloss.NewStyle().Foreground(m.theme.Subtext)
-	brandPlain := "career-ops by santifer.io"
+	brandPlain := "Devzard by santifer.io"
 	brand := lipgloss.NewStyle().Foreground(m.theme.Overlay).Render(brandPlain)
 	budget := m.width - 2
 	if budget < 1 {

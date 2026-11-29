@@ -30,14 +30,14 @@ Renders the architecture diagrams into docs/architecture-{name}-{light,dark}.svg
   --write   regenerate every SVG
   --check   exit 1 if an SVG on disk differs from what --write would produce`;
 
-const BRAND = '#DD7627';
+const BRAND = '#26D1EB';
 const SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif";
 const MONO = 'ui-monospace,SFMono-Regular,Menlo,Consolas,monospace';
 
 // GitHub's own light and dark page colours, so the diagrams sit flush in either.
 export const THEMES = {
-  light: { bg: '#ffffff', panel: '#f6f8fa', border: '#d0d7de', text: '#1f2328', muted: '#59636e', line: '#8c959f', tint: '#fdf1e7' },
-  dark: { bg: '#0d1117', panel: '#161b22', border: '#30363d', text: '#e6edf3', muted: '#9198a1', line: '#6e7681', tint: '#2a1d12' },
+  light: { bg: '#ffffff', panel: '#f6f8fa', border: '#d0d7de', text: '#1f2328', muted: '#59636e', line: '#8c959f', tint: '#e0f8fd' },
+  dark: { bg: '#0d1117', panel: '#161b22', border: '#30363d', text: '#e6edf3', muted: '#9198a1', line: '#6e7681', tint: '#0d2e35' },
 };
 
 const W = 760;

@@ -18,7 +18,7 @@ import { SAMPLE_CV_PAYLOAD, SAMPLE_COVER_PAYLOAD } from "./template-sample-resum
 const BASE_TEMPLATE = "standard";
 const PREVIEW_TIMEOUT_MS = 20_000;
 
-/** @param {string} codeRoot absolute path to the career-ops checkout */
+/** @param {string} codeRoot absolute path to the Devzard checkout */
 async function loadResolver(codeRoot) {
   return import(/* webpackIgnore: true */ pathToFileURL(path.join(codeRoot, "cv-templates.mjs")).href);
 }

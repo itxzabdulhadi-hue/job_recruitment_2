@@ -16,7 +16,7 @@ func newCatppuccinLatte() Theme {
 		Mauve:  lipgloss.Color("#8839ef"),
 		Green:  lipgloss.Color("#40a02b"),
 		Yellow: lipgloss.Color("#df8e1d"),
-		Sky:    lipgloss.Color("#04a5e5"),
+		Sky:    lipgloss.Color("#0E7490"), // Devzard brand cyan (deep, for light base)
 		Peach:  lipgloss.Color("#fe640b"),
 		Red:    lipgloss.Color("#d20f39"),
 		Pink:   lipgloss.Color("#ea76cb"),

@@ -48,7 +48,7 @@
         "supportURL": "https://github.com/career-ops-hq/career-ops/issues",
         "privacyPolicyURL": "https://github.com/career-ops-hq/career-ops/blob/main/openai-directory/README.md#what-it-runs-sends-and-fetches",
         "termsOfServiceURL": "https://github.com/career-ops-hq/career-ops/blob/main/LICENSE",
-        "brandColor": "#D5742E",
+        "brandColor": "#0E7490",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
       }

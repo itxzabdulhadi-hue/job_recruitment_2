@@ -3,7 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 
-// The career-ops-docs home signature: an animated grain-gradient glow. Deferred
+// The Devzard-docs home signature: an animated grain-gradient glow. Deferred
 // to browser idle, skipped on reduced-motion, ssr:false → zero LCP cost. Renders
 // grain in the corners (transparent center) so the dot-grid shows through.
 const GrainGradient = dynamic(
@@ -43,7 +43,7 @@ export function HeroGlow() {
   return (
     <GrainGradient
       className="absolute inset-0 z-0 animate-fade-in-delayed"
-      colors={dark ? ["#D5742E", "#9c2f05", "#7A2A0000"] : ["#f6c89a", "#e8a35f", "#D5742E00"]}
+      colors={dark ? ["#26D1EB", "#0b5b6e", "#0b5b6e00"] : ["#a8f0fc", "#5fd9ee", "#26D1EB00"]}
       colorBack="#00000000"
       softness={1}
       intensity={dark ? 0.42 : 0.26}

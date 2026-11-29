@@ -1,24 +1,16 @@
-import { instrumentSerif } from "@/lib/fonts";
-
-// Brand mark — lowercase "co" on brand orange in Instrument Serif. Matches the
-// favicon (src/app/icon.tsx) and the career-ops-docs home one-for-one so the
-// app reads as a sibling. Dual meaning: "co" of career-ops AND "co" of
-// companies — the word the manifesto inverts ("…AI to choose companies").
+// Devzard brand mark — the angular DZ monogram with the cyan slash on a white
+// tile. Same geometry as the favicon (src/app/icon.svg) and the source logo.
+// The tile stays white in both themes, exactly like the printed logo.
 export function CoMark({ size = 28 }: { size?: number }) {
   return (
     <span
       aria-hidden="true"
-      className={`${instrumentSerif.className} inline-flex shrink-0 items-center justify-center rounded-md bg-brand text-white`}
-      style={{
-        width: size,
-        height: size,
-        fontSize: Math.round(size * 0.78),
-        letterSpacing: "0.01em",
-        lineHeight: 1,
-        paddingBottom: Math.round(size * 0.08),
-      }}
+      className="inline-flex shrink-0 items-center justify-center overflow-hidden rounded-[22%] bg-white shadow-[inset_0_0_0_1px_rgba(0,0,0,0.08)] dark:shadow-[inset_0_0_0_1px_rgba(255,255,255,0.16)]"
+      style={{ width: size, height: size }}
     >
-      co
+      <svg viewBox="0 0 96 96" width={size} height={size} role="img">
+        <g transform="translate(14.000 21.846) scale(0.18037)"><path fill-rule="evenodd" d="M0.664 287.250C0.414 286.837 6.688 278.717 14.605 269.204L29.000 125.954C29.000 2.492 29.038 0.000 30.917 0.000C31.971 0.000 32.983 0.377 33.167 0.837C33.350 1.297 43.058 10.066 54.739 20.323C154.017 107.496 162.122 115.396 170.857 133.500C177.144 146.531 177.807 150.216 174.679 154.753C168.284 164.029 145.350 191.500 144.000 191.500C142.855 191.500 142.354 189.725 141.881 184.000C139.603 156.401 130.797 143.578 87.864 105.338C73.106 92.193 70.527 90.338 69.444 92.091C68.644 93.384 68.815 245.148 69.617 245.951C69.918 246.253 84.634 246.725 102.319 247.000C130.385 247.436 134.512 247.698 134.774 249.058C135.038 250.435 114.037 278.018 107.219 285.250L52.872 288.000C24.407 288.000 0.914 287.663 0.664 287.250ZM130.000 286.088C130.000 284.058 152.710 255.205 237.603 149.376C266.569 113.267 290.320 82.998 290.384 82.112C290.489 80.650 284.580 80.453 226.848 80.000L159.219 76.500C151.155 70.417 118.954 40.637 119.305 39.586C119.562 38.814 156.847 38.427 248.333 38.246C375.202 37.996 377.000 38.020 377.000 39.937C377.000 41.007 376.496 42.193 375.880 42.574C374.569 43.384 320.240 111.396 246.132 205.000C239.818 212.975 230.395 224.848 225.192 231.385C219.990 237.922 215.680 243.997 215.616 244.885C215.510 246.357 222.358 246.523 292.784 246.756C359.573 246.978 370.144 247.211 370.630 248.477C371.117 249.747 348.668 278.285 341.309 285.750L234.545 288.000C132.269 288.000 130.000 287.959 130.000 286.088Z" fill="#0B0B0B"/><path fill-rule="evenodd" d="M128.000 247.059C121.580 246.681 118.500 246.110 118.500 245.298C118.500 244.011 138.517 218.232 158.000 194.427C159.925 192.075 163.720 187.304 166.432 183.825C169.145 180.346 172.970 175.656 174.932 173.403C176.895 171.150 183.884 162.476 190.464 154.128C202.448 138.923 203.111 138.323 215.500 131.468C216.600 130.859 222.494 127.130 228.597 123.181C239.588 116.069 242.000 114.974 242.000 117.096C242.000 118.685 239.326 122.281 222.028 143.959C213.487 154.661 205.600 164.624 204.500 166.100C203.400 167.575 194.400 178.786 184.500 191.012C159.000 222.503 144.942 240.004 141.699 244.294C140.159 246.332 138.584 247.914 138.199 247.809C137.815 247.703 133.225 247.366 128.000 247.059Z" fill="#26D1EB"/></g>
+      </svg>
     </span>
   );
 }

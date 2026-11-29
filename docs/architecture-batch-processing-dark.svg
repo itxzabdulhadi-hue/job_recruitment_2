@@ -3,19 +3,19 @@
   <rect width="760" height="446" rx="12" fill="#0d1117"/>
   <rect x="35" y="16" width="210" height="76" rx="10" fill="#161b22" stroke="#30363d"/>
   <clipPath id="bp-input"><rect x="35" y="16" width="210" height="76" rx="10"/></clipPath>
-  <rect x="35" y="16" width="6" height="76" fill="#DD7627" clip-path="url(#bp-input)"/>
+  <rect x="35" y="16" width="6" height="76" fill="#26D1EB" clip-path="url(#bp-input)"/>
   <text x="140" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">Input offers</text>
   <text x="140" y="60" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">batch/batch-input.tsv</text>
   <text x="140" y="79" text-anchor="middle" font-size="12.5" fill="#9198a1">id, url, source, notes</text>
   <rect x="275" y="16" width="210" height="76" rx="10" fill="#161b22" stroke="#30363d"/>
   <clipPath id="bp-runner"><rect x="275" y="16" width="210" height="76" rx="10"/></clipPath>
-  <rect x="275" y="16" width="6" height="76" fill="#DD7627" clip-path="url(#bp-runner)"/>
+  <rect x="275" y="16" width="6" height="76" fill="#26D1EB" clip-path="url(#bp-runner)"/>
   <text x="380" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">Orchestrator</text>
   <text x="380" y="60" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">batch/batch-runner.sh</text>
   <text x="380" y="79" text-anchor="middle" font-size="12.5" fill="#9198a1">parallelism, retries, resume</text>
   <rect x="515" y="16" width="210" height="76" rx="10" fill="#161b22" stroke="#30363d"/>
   <clipPath id="bp-workers"><rect x="515" y="16" width="210" height="76" rx="10"/></clipPath>
-  <rect x="515" y="16" width="6" height="76" fill="#DD7627" clip-path="url(#bp-workers)"/>
+  <rect x="515" y="16" width="6" height="76" fill="#26D1EB" clip-path="url(#bp-workers)"/>
   <text x="620" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">N headless workers</text>
   <text x="620" y="60" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">batch/batch-prompt.md</text>
   <text x="620" y="79" text-anchor="middle" font-size="12.5" fill="#9198a1">parallel only with claude -p</text>
@@ -24,29 +24,29 @@
   <text x="390" y="114" font-size="12" fill="#9198a1">reads + writes</text>
   <rect x="275" y="128" width="210" height="64" rx="10" fill="#161b22" stroke="#30363d"/>
   <clipPath id="bp-state"><rect x="275" y="128" width="210" height="64" rx="10"/></clipPath>
-  <rect x="275" y="128" width="6" height="64" fill="#DD7627" clip-path="url(#bp-state)"/>
+  <rect x="275" y="128" width="6" height="64" fill="#26D1EB" clip-path="url(#bp-state)"/>
   <text x="380" y="155" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Progress</text>
   <text x="380" y="176" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">batch/batch-state.tsv</text>
   <line x1="620" y1="92" x2="620" y2="222" stroke="#6e7681" stroke-width="2"/>
   <text x="630" y="160" font-size="12" fill="#9198a1">each worker writes</text>
   <line x1="140" y1="222" x2="620" y2="222" stroke="#6e7681" stroke-width="2" stroke-linecap="round"/>
   <line x1="140" y1="222" x2="140" y2="239" stroke="#6e7681" stroke-width="2"/><path d="M134 237 L146 237 L140 246 Z" fill="#6e7681"/><line x1="380" y1="222" x2="380" y2="239" stroke="#6e7681" stroke-width="2"/><path d="M374 237 L386 237 L380 246 Z" fill="#6e7681"/><line x1="620" y1="222" x2="620" y2="239" stroke="#6e7681" stroke-width="2"/><path d="M614 237 L626 237 L620 246 Z" fill="#6e7681"/>
-  <rect x="35" y="246" width="210" height="72" rx="10" fill="#2a1d12" stroke="#DD7627"/>
+  <rect x="35" y="246" width="210" height="72" rx="10" fill="#0d2e35" stroke="#26D1EB"/>
   <text x="140" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">Report</text>
   <text x="140" y="290" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">reports/NNN-*.md</text>
   <text x="140" y="309" text-anchor="middle" font-size="12.5" fill="#9198a1">A-H evaluation</text>
-  <rect x="275" y="246" width="210" height="72" rx="10" fill="#2a1d12" stroke="#DD7627"/>
+  <rect x="275" y="246" width="210" height="72" rx="10" fill="#0d2e35" stroke="#26D1EB"/>
   <text x="380" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">PDF</text>
   <text x="380" y="290" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">output/*.pdf</text>
   <text x="380" y="309" text-anchor="middle" font-size="12.5" fill="#9198a1">tailored CV</text>
-  <rect x="515" y="246" width="210" height="72" rx="10" fill="#2a1d12" stroke="#DD7627"/>
+  <rect x="515" y="246" width="210" height="72" rx="10" fill="#0d2e35" stroke="#26D1EB"/>
   <text x="620" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#e6edf3">Tracker TSV</text>
   <text x="620" y="290" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">batch/tracker-additions/</text>
   <text x="620" y="309" text-anchor="middle" font-size="12.5" fill="#9198a1">one line per offer</text>
   <line x1="620" y1="318" x2="620" y2="359" stroke="#6e7681" stroke-width="2"/><path d="M614 357 L626 357 L620 366 Z" fill="#6e7681"/>
   <text x="610" y="339" text-anchor="end" font-size="12" fill="#9198a1">after the batch:</text>
   <text x="610" y="356" text-anchor="end" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">merge-tracker.mjs</text>
-  <rect x="515" y="366" width="210" height="64" rx="10" fill="#2a1d12" stroke="#DD7627"/>
+  <rect x="515" y="366" width="210" height="64" rx="10" fill="#0d2e35" stroke="#26D1EB"/>
   <text x="620" y="393" text-anchor="middle" font-size="16" font-weight="700" fill="#e6edf3">Canonical tracker</text>
   <text x="620" y="414" text-anchor="middle" font-size="12.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#9198a1">data/applications.md</text>
 </svg>

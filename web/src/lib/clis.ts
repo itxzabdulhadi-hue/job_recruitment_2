@@ -6,8 +6,8 @@ import { installedCliIds, pickUsableCli } from "./cli-pick.mjs";
 import { careerOpsRoot } from "./career-ops";
 import { readRememberedCli } from "./remembered-cli.mjs";
 
-// Server-only (node imports). The agnostic runtimes career-ops can delegate to
-// in headless mode (AGENTS.md). Install URLs from career-ops-docs.
+// Server-only (node imports). The agnostic runtimes Devzard can delegate to
+// in headless mode (AGENTS.md). Install URLs from Devzard-docs.
 export type CliSpec = {
   id: string;
   name: string;

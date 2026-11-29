@@ -50,7 +50,7 @@ export function profilePath(root) {
  * user, and the consumer is a prompt, so a line this function invented would
  * read there as something the user wrote.
  *
- * @param {string} root career-ops home, i.e. careerOpsRoot()
+ * @param {string} root Devzard home, i.e. careerOpsRoot()
  * @returns {string}
  */
 export function readProfileMemory(root) {

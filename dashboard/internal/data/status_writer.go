@@ -41,7 +41,7 @@ func CheckoutScriptPath(name string) (string, error) {
 			return filepath.Abs(script)
 		}
 	}
-	return "", fmt.Errorf("dashboard actions need %s in the career-ops checkout", name)
+	return "", fmt.Errorf("dashboard actions need %s in the Devzard checkout", name)
 }
 
 func runStatusWriter(dataRoot, report, status, note string) error {
